@@ -1,0 +1,11 @@
+build/
+out/
+.vs/
+.vscode/
+*.user
+*.suo
+*.log
+__pycache__/
+*.pyc
+test_tree/
+*.tmp
