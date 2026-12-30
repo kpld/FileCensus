@@ -4,6 +4,10 @@
 
 A Windows-first **C++17 + Qt 6 (Widgets)** desktop tool for fast, **strictly read-only metadata** census of large file systems: local drives, mapped drives, and UNC network shares.
 
+![FileCensus screenshot](docs/images/screenshot.png)
+
+*A real scan: 847,137 files / 93.27 GB in 23.79 s. The biggest share turned out to be Qt debug symbols (.pdb, 24.55%).*
+
 ## Hard design boundaries
 
 - **Read-only metadata only**: directory enumeration and file attributes (name, size, modified time) only. Scanned files are never opened — no reads, no mmap, no hashing.
